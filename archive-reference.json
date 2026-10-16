@@ -1,0 +1,27 @@
+{
+  "source": "merca-v6/supplement/data/subgroups.csv.gz",
+  "fields": [
+    "subgroup_id",
+    "p",
+    "q",
+    "m",
+    "generator",
+    "order_p",
+    "order_q",
+    "k",
+    "half_power",
+    "half_mod_p",
+    "half_mod_q",
+    "sum",
+    "twice_sum_minus_mk",
+    "balanced",
+    "generator_count",
+    "index",
+    "category",
+    "annihilator",
+    "local_type"
+  ],
+  "rows": 75090,
+  "canonical_rows_sha256": "417c61c9e0ccd0a05f684638c1a1c06f0fd8ecc1edc23024eeed0c537e3fe6f8",
+  "canonicalization": "One sorted-key compact JSON object plus LF per CSV row, in stored row order; all values are strings."
+}

@@ -1,0 +1,43 @@
+{
+  "repository": "https://github.com/the-omega-institute/trureturing",
+  "commit": "434cd5ce5a33609c7d2ecd2d450931460a8d1858",
+  "sources": [
+    {
+      "path": "D5/S0/Certificates/MercaResidueSumEvenOrderRefutation.lean",
+      "theorem": "D5.S0.Certificates.MercaResidueSumEvenOrderRefutation.result",
+      "source_sha256": "e04b1bcca6b88a623dbef878bd4c6e7927b6115be8ea7934fef058a16db070c4",
+      "github_source_url": "https://github.com/the-omega-institute/trureturing/blob/434cd5ce5a33609c7d2ecd2d450931460a8d1858/D5/S0/Certificates/MercaResidueSumEvenOrderRefutation.lean",
+      "retrieved_at_pinned_revision": true,
+      "scope": "Counterexample to the ordinary even-order residue-sum conjecture at (a,m)=(2,15)."
+    },
+    {
+      "path": "D5/S3/Arith/Congruence/MercaLiftedResidueSumPrimeOrder.lean",
+      "theorem": "D5.S3.Arith.Congruence.MercaLiftedResidueSumPrimeOrder.result",
+      "source_sha256": "b3d81011a2626bdd905306071e50583801313ff7bbe471aac3af0b6934aabe56",
+      "github_source_url": "https://github.com/the-omega-institute/trureturing/blob/434cd5ce5a33609c7d2ecd2d450931460a8d1858/D5/S3/Arith/Congruence/MercaLiftedResidueSumPrimeOrder.lean",
+      "retrieved_at_pinned_revision": true,
+      "scope": "Lifted identity: sum over i=1..orderOf(a mod p) of ((2*a^i+p) mod (2*p)) equals p*orderOf(a mod p), for p prime, a positive coprime to p, and even order. Not the ordinary residue-sum identity."
+    }
+  ],
+  "historical_v6_validation": "The two pinned public source files were retrieved in this revision and match the previously recorded source hashes. This revision does not run Lean and does not claim a formalization of the index-two, quartic, or sextic analysis.",
+  "v9_validation": "Historical v6 source provenance retained. V9 did not retrieve these source files again and did not run Lean; its new mathematical checks are informal proof checks and exact Python computations.",
+  "lean_toolchain_at_revision": "leanprover/lean4:v4.33.0",
+  "mathlib_at_revision": [
+    {
+      "url": "https://github.com/leanprover-community/mathlib4",
+      "type": "git",
+      "subDir": null,
+      "scope": "leanprover-community",
+      "rev": "db584cd6d46c92f209a44c0f1c829460d327499d",
+      "name": "mathlib",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "v4.33.0",
+      "inherited": false,
+      "configFile": "lakefile.lean"
+    }
+  ],
+  "package_version": "v12",
+  "manuscript": "ma-merca-zhang-residue-sums-v12.tex",
+  "revision": "434cd5ce5a33609c7d2ecd2d450931460a8d1858",
+  "v12_validation": "Pinned source files were retrieved and read through gh api at the immutable revision recorded in PROVENANCE.md. No Lean or Lake execution was performed; no formal validation is claimed for the manuscript additions."
+}

@@ -1,0 +1,80 @@
+{
+  "package_version": "v12",
+  "date": "2026-10-16",
+  "title": "Residue Sums Modulo Products of Two Distinct Odd Primes",
+  "authors": [
+    "Haobo Ma",
+    "Mircea Merca",
+    "Wenlin Zhang"
+  ],
+  "corresponding_author": "Mircea Merca",
+  "canonical_repository": "https://github.com/the-omega-institute/residue-sums-pq-data",
+  "publication_status": "Prepared locally for publication; no repository push or release operation was performed here.",
+  "manuscript": {
+    "filename": "ma-merca-zhang-residue-sums-v12.tex",
+    "sha256": "afbbeb148c1e8955684c0a9b7130d807755258cb0b2a2f87abd063687c7a8732"
+  },
+  "runtime": {
+    "python": "3.14.4",
+    "system": "Darwin",
+    "machine": "arm64"
+  },
+  "licences": {
+    "code": "MIT",
+    "data_and_documentation": "CC-BY-4.0"
+  },
+  "files": {
+    "LICENSE-CODE-MIT.txt": {
+      "bytes": 1097,
+      "sha256": "4a4e65f7400ca9c69e22a4c406da48ce5d00f35f5aebbdb0d59a3715071f9ba0"
+    },
+    "LICENSE-DATA-CC-BY-4.0.txt": {
+      "bytes": 17023,
+      "sha256": "d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744"
+    },
+    "PROVENANCE.md": {
+      "bytes": 3531,
+      "sha256": "8cc0e78c89c869277ed6f19936644010a133966a3d7e1d045bee71eb15e0d01b"
+    },
+    "README.md": {
+      "bytes": 10861,
+      "sha256": "90c25ad1dfec9c828ae53232c51374d9ac18e725361b2294f36c1eb7edef1013"
+    },
+    "archive-reference.json": {
+      "bytes": 614,
+      "sha256": "e2208842d971810aa59c863999b7484bdf5dea4940381898f966fe74dd88d2ce"
+    },
+    "data/checks.json": {
+      "bytes": 230163,
+      "sha256": "4d9fb72f217dc2a11f918790a04b6187dc67481dbbb221d4eab6a39ba5703170"
+    },
+    "data/subgroups.csv.gz": {
+      "bytes": 1231216,
+      "sha256": "8376612e9a5846b71677a15cb256bf554a879415fbd01bf61ad181bea6c67437"
+    },
+    "formal-provenance.json": {
+      "bytes": 2768,
+      "sha256": "0b35e3bb026520437d2d06f5d18b495defd846c3b4087a534207291131f7e3ff"
+    },
+    "residue_sum_census.py": {
+      "bytes": 21571,
+      "sha256": "f1844b7e393123836daefe6ba637f6e002dbf9245b3dc98d5628a5fb909c0535"
+    },
+    "v12-results.json": {
+      "bytes": 7192,
+      "sha256": "75360c76cdc3e361095c07bd15f6b4844eaf966728e5a300dbaa4e8af1518bfa"
+    },
+    "verification-results.json": {
+      "bytes": 14639,
+      "sha256": "58053631e2bbc7a95a9324dcb69550b819fcaa7f70145b1c51db6a9dbbf07949"
+    },
+    "verify_v12.py": {
+      "bytes": 11019,
+      "sha256": "036dee4a2885f799959b191c2c51a90876dcfcc764925327825bcdbaa782ff6b"
+    },
+    "verify_v8.py": {
+      "bytes": 13160,
+      "sha256": "8e6d9e52c4b64029cd25913dfdc4c0c6f711afbce63cbf73d2814ff37b95cb07"
+    }
+  }
+}

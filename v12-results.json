@@ -1,0 +1,395 @@
+{
+  "python": "3.14.4",
+  "arithmetic": "Exact integers and integer pairs",
+  "source_sha256": "036dee4a2885f799959b191c2c51a90876dcfcc764925327825bcdbaa782ff6b",
+  "general_lift": {
+    "prime_bound": 43,
+    "counts": {
+      "cosets": 6948,
+      "subgroup_prime_pairs": 876
+    }
+  },
+  "A": {
+    "r_bound": 500,
+    "q_bound": 200,
+    "counts": {
+      "all_lifts": 1023,
+      "eligible_lifts": 715,
+      "eligible_balanced": 234,
+      "eligible_all_cosets_centered": 174,
+      "local_conductors": 23,
+      "density_admissible_residue_classes": 184860
+    },
+    "local_data": [
+      {
+        "r": 13,
+        "generator": 2,
+        "u": -1,
+        "v": -1,
+        "local_sums": [
+          13,
+          13,
+          26,
+          26
+        ],
+        "balanced_density": "1/2"
+      },
+      {
+        "r": 29,
+        "generator": 2,
+        "u": 1,
+        "v": -1,
+        "local_sums": [
+          116,
+          87,
+          87,
+          116
+        ],
+        "balanced_density": "1/2"
+      },
+      {
+        "r": 37,
+        "generator": 2,
+        "u": -1,
+        "v": 1,
+        "local_sums": [
+          148,
+          185,
+          185,
+          148
+        ],
+        "balanced_density": "1/2"
+      },
+      {
+        "r": 53,
+        "generator": 2,
+        "u": 1,
+        "v": 1,
+        "local_sums": [
+          371,
+          371,
+          318,
+          318
+        ],
+        "balanced_density": "1/2"
+      },
+      {
+        "r": 61,
+        "generator": 2,
+        "u": -1,
+        "v": 1,
+        "local_sums": [
+          427,
+          488,
+          488,
+          427
+        ],
+        "balanced_density": "1/2"
+      },
+      {
+        "r": 101,
+        "generator": 2,
+        "u": 3,
+        "v": -1,
+        "local_sums": [
+          1414,
+          1212,
+          1111,
+          1313
+        ],
+        "balanced_density": "1/4"
+      },
+      {
+        "r": 109,
+        "generator": 6,
+        "u": -5,
+        "v": -3,
+        "local_sums": [
+          1199,
+          1308,
+          1744,
+          1635
+        ],
+        "balanced_density": "1/4"
+      },
+      {
+        "r": 149,
+        "generator": 2,
+        "u": -3,
+        "v": -3,
+        "local_sums": [
+          2533,
+          2533,
+          2980,
+          2980
+        ],
+        "balanced_density": "1/2"
+      },
+      {
+        "r": 157,
+        "generator": 5,
+        "u": -1,
+        "v": -3,
+        "local_sums": [
+          2983,
+          2826,
+          3140,
+          3297
+        ],
+        "balanced_density": "1/4"
+      },
+      {
+        "r": 173,
+        "generator": 2,
+        "u": 3,
+        "v": 1,
+        "local_sums": [
+          3979,
+          3806,
+          3460,
+          3633
+        ],
+        "balanced_density": "1/4"
+      },
+      {
+        "r": 181,
+        "generator": 2,
+        "u": -7,
+        "v": -1,
+        "local_sums": [
+          3439,
+          3982,
+          4706,
+          4163
+        ],
+        "balanced_density": "1/4"
+      },
+      {
+        "r": 197,
+        "generator": 2,
+        "u": 1,
+        "v": 3,
+        "local_sums": [
+          4925,
+          5122,
+          4728,
+          4531
+        ],
+        "balanced_density": "1/4"
+      },
+      {
+        "r": 229,
+        "generator": 6,
+        "u": -3,
+        "v": -5,
+        "local_sums": [
+          6183,
+          5954,
+          6870,
+          7099
+        ],
+        "balanced_density": "1/4"
+      },
+      {
+        "r": 269,
+        "generator": 2,
+        "u": -5,
+        "v": 1,
+        "local_sums": [
+          8339,
+          9146,
+          9684,
+          8877
+        ],
+        "balanced_density": "1/4"
+      },
+      {
+        "r": 277,
+        "generator": 5,
+        "u": 3,
+        "v": 5,
+        "local_sums": [
+          9972,
+          10249,
+          9141,
+          8864
+        ],
+        "balanced_density": "1/4"
+      },
+      {
+        "r": 293,
+        "generator": 2,
+        "u": -3,
+        "v": 3,
+        "local_sums": [
+          10255,
+          11134,
+          11134,
+          10255
+        ],
+        "balanced_density": "1/2"
+      },
+      {
+        "r": 317,
+        "generator": 2,
+        "u": -1,
+        "v": -5,
+        "local_sums": [
+          12363,
+          11729,
+          12680,
+          13314
+        ],
+        "balanced_density": "1/4"
+      },
+      {
+        "r": 349,
+        "generator": 2,
+        "u": 3,
+        "v": 1,
+        "local_sums": [
+          15705,
+          15356,
+          14658,
+          15007
+        ],
+        "balanced_density": "1/4"
+      },
+      {
+        "r": 373,
+        "generator": 2,
+        "u": -3,
+        "v": -1,
+        "local_sums": [
+          16785,
+          17158,
+          17904,
+          17531
+        ],
+        "balanced_density": "1/4"
+      },
+      {
+        "r": 389,
+        "generator": 2,
+        "u": -9,
+        "v": -1,
+        "local_sums": [
+          17116,
+          18672,
+          20617,
+          19061
+        ],
+        "balanced_density": "1/4"
+      },
+      {
+        "r": 397,
+        "generator": 5,
+        "u": -1,
+        "v": -5,
+        "local_sums": [
+          19453,
+          18659,
+          19850,
+          20644
+        ],
+        "balanced_density": "1/4"
+      },
+      {
+        "r": 421,
+        "generator": 2,
+        "u": -1,
+        "v": -7,
+        "local_sums": [
+          21892,
+          20629,
+          22313,
+          23576
+        ],
+        "balanced_density": "1/4"
+      },
+      {
+        "r": 461,
+        "generator": 2,
+        "u": 1,
+        "v": 7,
+        "local_sums": [
+          26738,
+          28121,
+          26277,
+          24894
+        ],
+        "balanced_density": "1/4"
+      }
+    ]
+  },
+  "B": {
+    "modulus_bound": 10000,
+    "counts": {
+      "norm_obstruction": 2100,
+      "primitive_odd_characters": 2346,
+      "cyclic_character_cases": 1948,
+      "centered_kernel_character_cases": 84,
+      "p5_parity_cases": 146,
+      "noncyclic_character_cases": 398,
+      "distinct_kernels": 1173,
+      "distinct_centered_kernels": 42,
+      "distinct_cyclic_kernels": 974,
+      "distinct_noncyclic_kernels": 199
+    },
+    "examples": {
+      "85": {
+        "local_exponents": [
+          1,
+          2
+        ],
+        "x": 0,
+        "y": 1,
+        "coset_sums": [
+          680,
+          765,
+          680,
+          595
+        ],
+        "relative_class_number_from_formula": 2
+      },
+      "185": {
+        "local_exponents": [
+          1,
+          2
+        ],
+        "x": -2,
+        "y": 1,
+        "coset_sums": [
+          2960,
+          3515,
+          3700,
+          3145
+        ],
+        "relative_class_number_from_formula": 10
+      }
+    },
+    "class_group_calculation_performed": false
+  },
+  "C": {
+    "prime_bound": 5000,
+    "counts": {
+      "theorem_primes": 337,
+      "nonzero_cancellation": 55,
+      "q_29_mod_57": 19
+    },
+    "sextic_class_counts": {
+      "4": 58,
+      "0": 56,
+      "2": 56,
+      "5": 55,
+      "1": 59,
+      "3": 53
+    },
+    "example_551": {
+      "generator": 11,
+      "order": 84,
+      "sum": 23142
+    }
+  },
+  "elapsed_seconds": 6.965
+}
